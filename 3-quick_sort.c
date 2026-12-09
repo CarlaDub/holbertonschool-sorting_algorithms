@@ -37,7 +37,7 @@ static int partition(int *array, size_t size, int low, int high)
 	{
 		if (array[j] < pivot)
 		{
-			if (i != j)
+			if (array[i] != array[j])
 			{
 				swap(&array[i], &array[j]);
 				print_array(array, size);
@@ -46,7 +46,7 @@ static int partition(int *array, size_t size, int low, int high)
 		}
 	}
 
-	if (i != high)
+	if (array[i] != array[high])
 	{
 		swap(&array[i], &array[high]);
 		print_array(array, size);
